@@ -55,6 +55,20 @@ hr {
     background: linear-gradient(to right, transparent, #76202f, #b52b43, #76202f, transparent);
 }
 
+#msgs::before {
+    content: "";
+    position: fixed;
+    left: 7vh;
+    bottom: 8vh;
+    width: 18vh;
+    height: 18vh;
+    z-index: 0;
+    pointer-events: none;
+    background: url("qr.png") center center no-repeat;
+    background-size: contain;
+    box-shadow: 0 0 18px rgba(248, 120, 0, 0.35);
+}
+
 #msgs::after {
     content: "";
     position: fixed;
